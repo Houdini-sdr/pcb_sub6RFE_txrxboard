@@ -1,0 +1,12 @@
+# Altium documents are binary (or CRLF text that Altium rewrites); store them byte for byte
+*.PrjPcb   -text -diff
+*.OutJob   -text -diff
+*.SchDoc   binary
+*.PcbDoc   binary
+*.PcbLib   binary
+*.SchLib   binary
+*.BomDoc   binary
+*.PCBDwf   binary
+*.pdf      binary
+*.png      binary
+*.jpg      binary

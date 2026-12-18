@@ -1,0 +1,23 @@
+### Altium Designer ###
+# Generated outputs: attached to the GitHub release of each revision, not kept in git
+Project Outputs*/
+# Engineering change order logs
+Project Logs*/
+# Previews, local history and comparison results
+**/__Previews/
+**/History/
+CompareHistory/
+# Auto-generated project files
+*.PrjPcbStructure
+*.PrjMbdStructure
+*.PcbDoc.htm
+*.metadata
+# Lock and temporary files
+**/*.ldb
+*.$$$
+~$*
+
+### Operating systems ###
+.DS_Store
+Thumbs.db
+desktop.ini
